@@ -1,0 +1,40 @@
+int main() {
+    int i;
+    int numb1[100], numb2[100], res[100];
+    
+    for (i = 0; i < 10; i++){
+        printf("Digite o %d nº: ", i);
+        scanf("%d", &numb1[i]);
+    }
+    
+    printf("\n!NOVA LISTA DE Nº!\n\n");
+    
+    for (i = 0; i < 10; i++){
+        printf("Digite o %d nº: ", i);
+        scanf("%d", &numb2[i]);
+    }
+    
+    printf("\n!DIFERÊNÇA!\n\n");
+    
+    for (i = 0; i < 10; i++){
+        res[i] = numb1[i] - numb2[i];
+        printf("%d: %d\n", i, res[i]);
+    }
+    
+    printf("\n!SOMA!\n\n");
+    
+    for (i = 0; i < 10; i++){
+        res[i] = numb1[i] + numb2[i];
+        printf("%d: %d\n", i, res[i]);
+    }
+    
+    printf("\n!PRODUTO!\n\n");
+    
+    for (i = 0; i < 10; i++){
+        res[i] = numb1[i] * numb2[i];
+        printf("%d: %d\n", i, res[i]);
+    }
+    
+    
+    return 0;
+}
